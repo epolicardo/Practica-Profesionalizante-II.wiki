@@ -1,0 +1,5 @@
+Welcome to the OrderNow project Documentation.
+
+You'll find all the information related to this project.
+
+In case you want to know more, do not hesitate contacting me.
