@@ -20,3 +20,13 @@
 * Como comercio gastronómico, quiero poder administrar los pedidos que recibo a través del sistema, para poder prepararlos y tenerlos listos cuando el usuario llegue.
 * Como comercio gastronómico, quiero poder recibir pagos de forma segura a través del sistema, para evitar el manejo de efectivo y simplificar el proceso de pago.
 * Como comercio gastronómico, quiero poder tener acceso a estadísticas y reportes de ventas a través del sistema, para poder hacer seguimiento al desempeño del negocio.
+
+
+* Como dueño del comercio, quiero poder ver un resumen de las ventas del día, para tener una idea general de cómo está funcionando mi negocio.
+* Como dueño del comercio, quiero poder ver un desglose detallado de las ventas, incluyendo los productos vendidos y el monto total, para saber qué es lo que más se vende y tener una mejor comprensión del desempeño de mi negocio.
+* Como dueño del comercio, quiero poder ver las reseñas y comentarios de los clientes, para tener una idea de cómo están percibiendo mi negocio y poder responder a cualquier inquietud o queja.
+* Como dueño del comercio, quiero poder actualizar la información del menú y los precios, para mantener el sistema actualizado y evitar confusiones con los clientes.
+* Como dueño del comercio, quiero poder agregar promociones y descuentos a mi oferta, para incentivar las ventas y fidelizar a los clientes.
+* Como dueño del comercio, quiero poder ver el historial de pedidos de los clientes, para identificar patrones y tomar decisiones basadas en datos.
+* Como dueño del comercio, quiero poder administrar y agregar usuarios del sistema, para delegar tareas y mantener el control de la información.
+* Como dueño del comercio, quiero poder generar informes de ventas y estadísticas, para tener una idea más precisa del desempeño del negocio y tomar decisiones informadas.
