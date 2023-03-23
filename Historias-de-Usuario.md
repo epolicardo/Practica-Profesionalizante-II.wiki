@@ -1,6 +1,6 @@
 ## Historias de usuario para el Módulo de Usuario:
 
-
+US-001 - [Alta de Usuario](https://github.com/epolicardo/Practica-Profesionalizante-II/wiki/US-001---Alta-de-usuario)
 * Como usuario nuevo, quiero poder ingresar mis datos personales en el sistema, para poder crear una cuenta y realizar pedidos.
 * Como usuario nuevo, quiero recibir un correo electrónico de confirmación para verificar mi cuenta, para poder tener acceso al sistema.
 * Como usuario nuevo, quiero poder hacer clic en el enlace de confirmación del correo electrónico, para confirmar mi cuenta y tener acceso al sistema.
